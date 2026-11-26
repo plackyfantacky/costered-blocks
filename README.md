@@ -1,3 +1,15 @@
+> [!NOTE]
+> **Project Status: Archived**
+>
+> Active development of Costered Blocks has ceased as I've
+> shifted my focus towards other areas of web development.
+> The repository will remain available for reference, but
+> no further updates or support are currently planned.
+>
+> I may revisit this project in the future if inspiration
+> strikes again. Until then, try not to break WordPress too much Have fun.
+
+
 <img src="logo.svg" alt="Description" width="800" alt="Costered Blocks" loading="lazy">
 
 > *"Because not every block needs to be blessed by the cult of Gutenberg."*
